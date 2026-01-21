@@ -24,23 +24,25 @@
           <p>No hay datos para el Panel TUGULA en esta fecha.</p>
         </ng-template>
       </div>
-  
-      <!-- Panel CALEDONIA 
+      -->
       <div class="columna">
         <h3>
-          Panel CALEDONIA - {{ getPromedioPorPanel(fecha, 'Panel CALEDONIA') }} %
+          Panel ZAMORA - {{ getPromedioPorPanel(fecha, 'Panel ZAMORA') }} %
         </h3>
-        <canvas id="chart-{{fecha}}-Panel CALEDONIA"></canvas>
-        <ion-list *ngIf="getPanelMessages(fecha, 'Panel CALEDONIA').length > 0; else noData2">
-          <ion-item *ngFor="let mensaje of getPanelMessages(fecha, 'Panel CALEDONIA')">
+        
+        <canvas id="chart-{{fecha}}-Panel ZAMORA"></canvas>
+        
+        <ion-list *ngIf="getPanelMessages(fecha, 'Panel ZAMORA').length > 0; else noData2">
+          <ion-item *ngFor="let mensaje of getPanelMessages(fecha, 'Panel ZAMORA')">
             <p>Potencia: {{ mensaje.voltaje }} W<br>Tiempo: {{ mensaje.tiempo }}</p>
           </ion-item>
         </ion-list>
+        
         <ng-template #noData2>
-          <p>No hay datos para el Panel CALEDONIA en esta fecha.</p>
+          <p>No hay datos para el Panel ZAMORA en esta fecha.</p>
         </ng-template>
       </div>
-      -->
+      
       <!-- Panel SAN CRISTOBAL -->
       <div class="columna">
         <h3>

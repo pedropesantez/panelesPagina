@@ -103,7 +103,7 @@ export class HomePage implements OnInit, AfterViewInit {
   getPanelFromSender(sender: string): string {
     switch (sender) {
       case '+593982138667':
-        return 'Panel CALEDONIA';
+        return 'Panel ZAMORA';
       case '+593996002370':
         return 'Panel TUGULA';
       case '+593962380047':
@@ -233,7 +233,7 @@ export class HomePage implements OnInit, AfterViewInit {
   }
 
   exportarXLSX() {
-    const panels = ['Panel TUGULA', 'Panel CALEDONIA', 'Panel SAN CRISTOBAL'];
+    const panels = ['Panel TUGULA', 'Panel ZAMORA', 'Panel SAN CRISTOBAL'];
     const wb = XLSX.utils.book_new(); // crea un nuevo libro Excel
 
     panels.forEach(panel => {
